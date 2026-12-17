@@ -192,6 +192,27 @@ address { font-style: normal; }
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
+/* ---- Screenshots ---- */
+
+.screenshots {
+  display: grid;
+  gap: 1.5rem;
+  margin: 2rem 0 1.5rem;
+}
+.screenshots figure { margin: 0; }
+.screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+.screenshots figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
 /* ---- Store badges (placeholders until the store links exist) ---- */
 
 .badges {
