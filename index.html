@@ -39,16 +39,24 @@
       <p class="lede">Vintage Card Games makes the card games people grew up playing with family and friends, for your phone, with rules that play the way the old house rules do.</p>
 
       <section class="app-feature" aria-labelledby="pepper-heading">
-        <svg class="app-icon" viewBox="0 0 96 96" role="img" aria-labelledby="pepper-icon-title">
-          <title id="pepper-icon-title">Pepper app icon: a fan of playing cards on green felt</title>
-          <rect width="96" height="96" rx="22" fill="#1d4a35"/>
-          <g stroke="#c9a227" stroke-width="1.2">
-            <rect x="22" y="22" width="30" height="42" rx="4" fill="#f7f0dc" transform="rotate(-16 48 78)"/>
-            <rect x="33" y="20" width="30" height="42" rx="4" fill="#f7f0dc"/>
-            <rect x="44" y="22" width="30" height="42" rx="4" fill="#f7f0dc" transform="rotate(16 48 78)"/>
+        <svg class="app-icon" viewBox="9 9 90 90" role="img" aria-labelledby="pepper-icon-title">
+          <title id="pepper-icon-title">Pepper app icon: a red pepper inside a brass ring on green felt</title>
+          <defs>
+            <radialGradient id="pi-felt" cx="54" cy="44" r="76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2f6e4e"/><stop offset="0.6" stop-color="#1f4d36"/><stop offset="1" stop-color="#122e20"/></radialGradient>
+            <linearGradient id="pi-body" x1="10" y1="10" x2="57" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff5a4a"/><stop offset="0.55" stop-color="#d62b22"/><stop offset="1" stop-color="#8e1712"/></linearGradient>
+            <linearGradient id="pi-cap" x1="15" y1="6" x2="35" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7bd06a"/><stop offset="1" stop-color="#2e7d32"/></linearGradient>
+          </defs>
+          <rect width="108" height="108" fill="url(#pi-felt)"/>
+          <circle cx="54" cy="54" r="31" fill="none" stroke="#c9a85a" stroke-width="1.6"/>
+          <circle cx="54" cy="54" r="28.2" fill="none" stroke="#c9a85a" stroke-opacity="0.45" stroke-width="0.6"/>
+          <g transform="translate(25.5 26.8) scale(0.85)" stroke-linecap="round">
+            <path d="M18,20 C10,26 10,40 18,48 C26,56 40,60 57,56 C44,52 34,44 30,36 C27,30 28,24 30,20 C26,17 21,17 18,20 Z" fill="url(#pi-body)"/>
+            <path d="M15,22 C19,15 28,14 33,20 C28,24 21,25 15,22 Z" fill="url(#pi-cap)"/>
+            <path d="M24,18 C24,12 28,7 35,6" fill="none" stroke="#3e9a44" stroke-width="3.5"/>
+            <path d="M17,29 C15,35 16,41 21,45" fill="none" stroke="#fff" stroke-opacity="0.8" stroke-width="3.5"/>
           </g>
-          <path d="M48 52c-6-5-10-8-10-12a5 5 0 0 1 10-1.5 5 5 0 0 1 10 1.5c0 4-4 7-10 12z" fill="#a3242b"/>
         </svg>
+
         <div>
           <h2 id="pepper-heading">Our first app: Pepper: 5-Handed Euchre</h2>
           <p>Pepper is classic Michigan-style five-handed euchre. You play against four computer players with the full table rules:</p>
